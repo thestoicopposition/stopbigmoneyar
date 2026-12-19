@@ -4,7 +4,7 @@ A faithful static replica of https://stopbigmoneyar.com, built from the
 original site's own source repo (github.com/davwright3/stopbigmoneyar)
 reconciled with the live site as fetched November 5, 2026. Original
 wording is preserved exactly, including the original's typos.
-Parked at: https://hirammcknoxt.github.io/stopbigmoneyar/
+Parked at: https://thestoicopposition.github.io/stopbigmoneyar/
 
 Custom domain: a CNAME file for stopbigmoneyar.com is included — Corey
 has approved pointing the domain at this GitHub Pages site. The DNS
